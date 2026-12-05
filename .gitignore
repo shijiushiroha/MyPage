@@ -1,0 +1,20 @@
+# 系统生成的文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
+
+# 环境变量与密钥：永远不要提交到仓库
+.env
+.env.*
+*.pem
+*.key
+.preview/

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>张小明 · 个人主页</title>
+  <meta name="description" content="张小明的个人主页：前端与 AI 应用方向的学习记录、技能、项目经历与联系方式。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%231d4ed8'/%3E%3Ctext x='50' y='70' font-size='52' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%E5%BC%A0%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    // 在浏览器第一次绘制前应用已保存的主题，避免深色模式下闪白
+    try {
+      var savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch (error) {
+      /* 隐私模式下 localStorage 可能不可用，忽略即可 */
+    }
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">张</span>
+        <span class="brand-name">张小明</span>
+      </a>
+
+      <nav class="site-nav" aria-label="页面导航">
+        <a href="#about">关于</a>
+        <a href="#skills">技能</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="切换深色模式">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4.2" />
+          <path d="M12 2.6v2.4M12 19v2.4M2.6 12h2.4M19 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7" />
+        </svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8Z" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="avatar" aria-hidden="true">张</div>
+      <h1>张小明</h1>
+      <p class="role">前端开发 · AI 应用方向</p>
+      <p class="lede">
+        我在用 AI Agent 从零搭建自己的作品集。这个页面就是用原生 HTML、CSS 和 JavaScript
+        手写的第一个成品——没有框架，没有构建工具，只有可读的代码和能打开的网址。
+      </p>
+
+      <ul class="hero-links">
+        <li><a class="btn btn-primary" href="mailto:you@example.com">发邮件</a></li>
+        <li>
+          <a class="btn" href="https://github.com/yourname" target="_blank" rel="noopener noreferrer">
+            GitHub<span class="sr-only">（在新标签页打开）</span>
+          </a>
+        </li>
+        <li><a class="btn" href="#projects">看项目</a></li>
+      </ul>
+    </section>
+
+    <section class="section wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">关于我</h2>
+      <div class="prose">
+        <p>
+          我关心的问题是：能不能只靠一个人、一台电脑和一个 AI Agent，把想法做成真实可访问的产品。
+          现在我在学习前端基础、命令行工具和 Git 工作流，把它们当作所有后续项目的底座。
+        </p>
+        <p>
+          接下来的计划是把每一周的练习都变成一个小页面或小工具，记录踩过的坑，
+          并且保证每一次修改都能预览、能回滚、能发布。
+        </p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">技能</h2>
+      <div class="skill-grid">
+        <div class="card">
+          <h3>语言与基础</h3>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>工具与流程</h3>
+          <ul class="tags">
+            <li>VS Code</li>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>命令行</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>正在学习</h3>
+          <ul class="tags">
+            <li>响应式布局</li>
+            <li>无障碍访问</li>
+            <li>AI Agent 工作流</li>
+            <li>静态站点部署</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">项目经历</h2>
+
+      <div class="project-list">
+        <article class="card project">
+          <div class="project-head">
+            <h3>个人主页</h3>
+            <span class="badge">已上线</span>
+          </div>
+          <p>
+            你正在看的这个页面。用原生 HTML、CSS 和 JavaScript 写成，手写响应式布局，
+            深色模式跟随系统设置，通过 Git 记录每一次修改，然后托管在 GitHub Pages 上。
+          </p>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>GitHub Pages</li>
+          </ul>
+        </article>
+
+        <article class="card project">
+          <div class="project-head">
+            <h3>待补充项目</h3>
+            <span class="badge badge-muted">占位</span>
+          </div>
+          <p>
+            这里换成你真正做过的东西：它解决什么问题、你负责哪一部分、结果如何。
+            一两句话讲清楚，比堆一堆技术名词更有说服力。
+          </p>
+          <ul class="tags">
+            <li>待补充</li>
+          </ul>
+        </article>
+
+        <article class="card project">
+          <div class="project-head">
+            <h3>下一个项目</h3>
+            <span class="badge badge-muted">计划中</span>
+          </div>
+          <p>
+            把日常重复的小事做成工具：一个命令行脚本、一个数据小看板，或者一个能问答的小助手。
+            先选一个能在周末做完的题目。
+          </p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>待定</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">联系方式</h2>
+      <p class="prose">有想法、有项目或者只是想聊聊，都可以直接找我。</p>
+
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label">邮箱</span>
+          <a href="mailto:you@example.com">you@example.com</a>
+        </li>
+        <li>
+          <span class="contact-label">GitHub</span>
+          <a href="https://github.com/yourname" target="_blank" rel="noopener noreferrer">
+            github.com/yourname<span class="sr-only">（在新标签页打开）</span>
+          </a>
+        </li>
+        <li>
+          <span class="contact-label">所在地</span>
+          <span>中国 · 你的城市</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2025</span> 张小明 · 用 HTML、CSS 和 JavaScript 手写</p>
+      <p class="footer-note">托管于 GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+</html>
